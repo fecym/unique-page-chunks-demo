@@ -1,0 +1,21 @@
+{
+  "name": "unique-page-chunks-demo",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vite-plugin-unique-page-chunks": "file:.yalc/vite-plugin-unique-page-chunks",
+    "vue": "^3.5.21",
+    "vue-router": "^4.5.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.1",
+    "vite": "^7.1.6",
+    "vite-bundle-analyzer": "^1.2.3"
+  }
+}
